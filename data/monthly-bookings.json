@@ -1,0 +1,86 @@
+[
+  {
+    "booking_month": "2024-01",
+    "total_bookings": 4,
+    "total_hours_booked": 10,
+    "monthly_revenue": 370,
+    "avg_booking_value": 92.5
+  },
+  {
+    "booking_month": "2024-02",
+    "total_bookings": 6,
+    "total_hours_booked": 16,
+    "monthly_revenue": 555,
+    "avg_booking_value": 92.5
+  },
+  {
+    "booking_month": "2024-03",
+    "total_bookings": 6,
+    "total_hours_booked": 15,
+    "monthly_revenue": 495,
+    "avg_booking_value": 82.5
+  },
+  {
+    "booking_month": "2024-04",
+    "total_bookings": 4,
+    "total_hours_booked": 12,
+    "monthly_revenue": 435,
+    "avg_booking_value": 108.75
+  },
+  {
+    "booking_month": "2024-05",
+    "total_bookings": 7,
+    "total_hours_booked": 21,
+    "monthly_revenue": 725,
+    "avg_booking_value": 103.57
+  },
+  {
+    "booking_month": "2024-06",
+    "total_bookings": 3,
+    "total_hours_booked": 9,
+    "monthly_revenue": 305,
+    "avg_booking_value": 101.67
+  },
+  {
+    "booking_month": "2024-07",
+    "total_bookings": 6,
+    "total_hours_booked": 18,
+    "monthly_revenue": 665,
+    "avg_booking_value": 110.83
+  },
+  {
+    "booking_month": "2024-08",
+    "total_bookings": 3,
+    "total_hours_booked": 7,
+    "monthly_revenue": 235,
+    "avg_booking_value": 78.33
+  },
+  {
+    "booking_month": "2024-09",
+    "total_bookings": 6,
+    "total_hours_booked": 15,
+    "monthly_revenue": 495,
+    "avg_booking_value": 82.5
+  },
+  {
+    "booking_month": "2024-10",
+    "total_bookings": 3,
+    "total_hours_booked": 10,
+    "monthly_revenue": 355,
+    "avg_booking_value": 118.33
+  },
+  {
+    "booking_month": "2024-11",
+    "total_bookings": 5,
+    "total_hours_booked": 13,
+    "monthly_revenue": 405,
+    "avg_booking_value": 81
+  },
+  {
+    "booking_month": "2024-12",
+    "total_bookings": 5,
+    "total_hours_booked": 15,
+    "monthly_revenue": 570,
+    "avg_booking_value": 114
+  }
+]

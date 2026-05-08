@@ -1,0 +1,38 @@
+[
+  {
+    "plan_name": "Creator Pro",
+    "monthly_fee": 149,
+    "total_customers": 7,
+    "total_bookings": 31,
+    "avg_bookings_per_customer": 4.43,
+    "total_revenue": 3780,
+    "revenue_per_customer": 540
+  },
+  {
+    "plan_name": "Studio Unlimited",
+    "monthly_fee": 299,
+    "total_customers": 4,
+    "total_bookings": 11,
+    "avg_bookings_per_customer": 2.75,
+    "total_revenue": 820,
+    "revenue_per_customer": 205
+  },
+  {
+    "plan_name": "Creator Starter",
+    "monthly_fee": 79,
+    "total_customers": 5,
+    "total_bookings": 13,
+    "avg_bookings_per_customer": 2.6,
+    "total_revenue": 800,
+    "revenue_per_customer": 160
+  },
+  {
+    "plan_name": "Day Pass",
+    "monthly_fee": 0,
+    "total_customers": 3,
+    "total_bookings": 3,
+    "avg_bookings_per_customer": 1,
+    "total_revenue": 210,
+    "revenue_per_customer": 70
+  }
+]

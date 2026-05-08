@@ -1,0 +1,62 @@
+[
+  {
+    "room_name": "Studio A — Photography Cyclorama",
+    "room_type": "Photography",
+    "hourly_rate": 45,
+    "total_bookings": 17,
+    "total_hours_booked": 54,
+    "total_revenue": 2430,
+    "avg_revenue_per_booking": 142.94,
+    "effective_hourly_rate": 45
+  },
+  {
+    "room_name": "Studio D — Creative Multipurpose",
+    "room_type": "Creative",
+    "hourly_rate": 25,
+    "total_bookings": 10,
+    "total_hours_booked": 38,
+    "total_revenue": 950,
+    "avg_revenue_per_booking": 95,
+    "effective_hourly_rate": 25
+  },
+  {
+    "room_name": "Studio E — Photography Flat Lay",
+    "room_type": "Photography",
+    "hourly_rate": 40,
+    "total_bookings": 6,
+    "total_hours_booked": 18,
+    "total_revenue": 720,
+    "avg_revenue_per_booking": 120,
+    "effective_hourly_rate": 40
+  },
+  {
+    "room_name": "Studio C — Beauty & Glam Room",
+    "room_type": "Beauty",
+    "hourly_rate": 30,
+    "total_bookings": 11,
+    "total_hours_booked": 22,
+    "total_revenue": 660,
+    "avg_revenue_per_booking": 60,
+    "effective_hourly_rate": 30
+  },
+  {
+    "room_name": "Studio B — Podcast & Audio Suite",
+    "room_type": "Podcast",
+    "hourly_rate": 35,
+    "total_bookings": 9,
+    "total_hours_booked": 18,
+    "total_revenue": 630,
+    "avg_revenue_per_booking": 70,
+    "effective_hourly_rate": 35
+  },
+  {
+    "room_name": "Studio F — Boardroom & Meetings",
+    "room_type": "Meeting",
+    "hourly_rate": 20,
+    "total_bookings": 5,
+    "total_hours_booked": 11,
+    "total_revenue": 220,
+    "avg_revenue_per_booking": 44,
+    "effective_hourly_rate": 20
+  }
+]

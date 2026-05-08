@@ -1,0 +1,92 @@
+[
+  {
+    "customer_name": "Aaliya Rahman",
+    "customer_segment": "Content Creator",
+    "plan_name": "Creator Pro",
+    "total_bookings": 7,
+    "total_spend": 1125,
+    "reviews_submitted": 7,
+    "avg_rating": 5
+  },
+  {
+    "customer_name": "Ben Okorie",
+    "customer_segment": "Content Creator",
+    "plan_name": "Creator Pro",
+    "total_bookings": 6,
+    "total_spend": 765,
+    "reviews_submitted": 5,
+    "avg_rating": 4.6
+  },
+  {
+    "customer_name": "Esme Torres",
+    "customer_segment": "Content Creator",
+    "plan_name": "Creator Pro",
+    "total_bookings": 5,
+    "total_spend": 610,
+    "reviews_submitted": 4,
+    "avg_rating": 4.3
+  },
+  {
+    "customer_name": "Chloe Mensah",
+    "customer_segment": "Beauty Professional",
+    "plan_name": "Creator Starter",
+    "total_bookings": 4,
+    "total_spend": 240,
+    "reviews_submitted": 2,
+    "avg_rating": 4
+  },
+  {
+    "customer_name": "Femi Adeyemi",
+    "customer_segment": "Small Business",
+    "plan_name": "Studio Unlimited",
+    "total_bookings": 4,
+    "total_spend": 400,
+    "reviews_submitted": 4,
+    "avg_rating": 4.5
+  },
+  {
+    "customer_name": "Maya Patel",
+    "customer_segment": "Content Creator",
+    "plan_name": "Creator Pro",
+    "total_bookings": 4,
+    "total_spend": 395,
+    "reviews_submitted": 3,
+    "avg_rating": 4.3
+  },
+  {
+    "customer_name": "David Osei",
+    "customer_segment": "Entrepreneur",
+    "plan_name": "Studio Unlimited",
+    "total_bookings": 3,
+    "total_spend": 240,
+    "reviews_submitted": 2,
+    "avg_rating": 3.5
+  },
+  {
+    "customer_name": "Imani Nkosi",
+    "customer_segment": "Entrepreneur",
+    "plan_name": "Creator Pro",
+    "total_bookings": 3,
+    "total_spend": 360,
+    "reviews_submitted": 3,
+    "avg_rating": 4.7
+  },
+  {
+    "customer_name": "Kemi Afolabi",
+    "customer_segment": "Beauty Professional",
+    "plan_name": "Creator Starter",
+    "total_bookings": 3,
+    "total_spend": 180,
+    "reviews_submitted": 1,
+    "avg_rating": 4
+  },
+  {
+    "customer_name": "Noah Baptiste",
+    "customer_segment": "Entrepreneur",
+    "plan_name": "Creator Pro",
+    "total_bookings": 3,
+    "total_spend": 315,
+    "reviews_submitted": 2,
+    "avg_rating": 4.5
+  }
+]
